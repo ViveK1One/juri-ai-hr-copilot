@@ -1,0 +1,15 @@
+# Secrets — keep .env only on your machine
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.local
+
+.env.local
+*.log
+logs/
+uploads/
+__pycache__/
+node_modules/
+dist/
+.venv/
